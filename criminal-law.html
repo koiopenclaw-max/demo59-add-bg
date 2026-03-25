@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Наказателно и административно право | Адвокатска кантора Богданови и Маринов</title>
+<meta name="description" content="Наказателно и административно право — защита по наказателни дела, обжалване на административни актове. Адвокатска кантора Богданови и Маринов.">
+<meta name="theme-color" content="#1a1a2e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy-950:#0a0d18;
+    --navy-900:#11172a;
+    --navy-800:#1a1a2e;
+    --gold:#d4af37;
+    --gold-soft:#f0d98a;
+    --pearl:#faf8f3;
+    --ink:#141821;
+    --muted:#596074;
+    --white:#ffffff;
+    --shadow:0 22px 60px rgba(8,12,24,0.18);
+    --radius:26px;
+    --container:min(1180px, calc(100vw - 2rem));
+  }
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Manrope",sans-serif;
+    color:var(--ink);
+    background:var(--white);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+
+  a{color:inherit}
+  button{font:inherit}
+
+  .site-shell{
+    min-height:100vh;
+    background:
+      radial-gradient(circle at top left, rgba(212,175,55,0.11), transparent 32%),
+      linear-gradient(180deg, #0d1322 0%, #121a31 18%, #f7f4ee 18%, #f7f4ee 100%);
+  }
+
+  .container{max-width:var(--container);width:100%;margin:0 auto;padding-inline:1rem}
+
+  .topbar{
+    position:sticky;
+    top:0;
+    z-index:20;
+    backdrop-filter:blur(18px);
+    background:rgba(10,13,24,0.78);
+    border-bottom:1px solid rgba(255,255,255,0.08);
+  }
+
+  .nav{
+    min-height:82px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:1rem;
+    padding:0.8rem 0;
+  }
+
+  .brand{
+    text-decoration:none;
+    display:grid;
+    gap:0.1rem;
+    color:var(--white);
+  }
+
+  .brand-mark{
+    font-family:"Cormorant Garamond",serif;
+    font-size:1.65rem;
+    letter-spacing:0.04em;
+    text-transform:uppercase;
+  }
+
+  .brand-note{
+    font-size:0.72rem;
+    letter-spacing:0.26em;
+    text-transform:uppercase;
+    color:rgba(255,255,255,0.64);
+  }
+
+  .nav-links{
+    display:flex;
+    align-items:center;
+    gap:1rem;
+    flex-wrap:wrap;
+    justify-content:flex-end;
+  }
+
+  .nav-links a{
+    text-decoration:none;
+    color:rgba(255,255,255,0.84);
+    font-size:0.95rem;
+  }
+
+  .nav-links a:hover,
+  .nav-links a:focus-visible{color:var(--gold-soft)}
+
+  .nav-cta{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-height:46px;
+    padding:0.8rem 1.2rem;
+    border-radius:999px;
+    background:linear-gradient(135deg, var(--gold) 0%, #b8911e 100%);
+    color:var(--navy-950);
+    font-weight:800;
+    box-shadow:0 12px 28px rgba(212,175,55,0.2);
+  }
+
+  .menu-toggle{
+    display:none;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    gap:0.32rem;
+    width:3rem;
+    height:3rem;
+    padding:0;
+    border:1px solid rgba(255,255,255,0.16);
+    border-radius:16px;
+    background:rgba(255,255,255,0.05);
+    color:var(--white);
+    cursor:pointer;
+  }
+
+  .menu-toggle span{
+    display:block;
+    width:1.2rem;
+    height:2px;
+    border-radius:999px;
+    background:currentColor;
+    transition:transform 220ms ease, opacity 220ms ease;
+  }
+
+  .menu-toggle.active span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .menu-toggle.active span:nth-child(2){opacity:0}
+  .menu-toggle.active span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+  main{overflow:visible}
+
+  section{padding:4.8rem 0}
+
+  .page-hero{
+    color:var(--white);
+    padding:4rem 0 3rem;
+    background:
+      radial-gradient(circle at 78% 18%, rgba(212,175,55,0.16), transparent 22%),
+      linear-gradient(180deg, rgba(10,13,24,0.96) 0%, rgba(17,23,42,0.92) 100%);
+  }
+
+  .breadcrumb{
+    display:flex;
+    flex-wrap:wrap;
+    gap:0.45rem;
+    align-items:center;
+    margin-bottom:1.2rem;
+    color:rgba(255,255,255,0.72);
+    font-size:0.8rem;
+    letter-spacing:0.02em;
+  }
+
+  .page-hero h1{
+    margin:0 0 1rem;
+    font-family:"Cormorant Garamond",serif;
+    font-size:clamp(2.5rem, 7vw, 4.9rem);
+    line-height:0.95;
+    letter-spacing:0.03em;
+    text-transform:uppercase;
+  }
+
+  .page-hero p{
+    max-width:780px;
+    margin:0;
+    font-size:1.05rem;
+    color:rgba(255,255,255,0.78);
+  }
+
+  .section-light{background:var(--white)}
+
+  .section-intro{
+    display:grid;
+    gap:1rem;
+    margin-bottom:2rem;
+  }
+
+  .section-tag{
+    width:max-content;
+    padding:0.55rem 0.9rem;
+    border-radius:999px;
+    background:rgba(212,175,55,0.12);
+    color:#866611;
+    font-size:0.78rem;
+    font-weight:800;
+    text-transform:uppercase;
+    letter-spacing:0.16em;
+  }
+
+  .section-title{
+    margin:0;
+    font-family:"Cormorant Garamond",serif;
+    font-size:clamp(2rem, 5vw, 3.4rem);
+    line-height:0.98;
+    letter-spacing:0.03em;
+    text-transform:uppercase;
+  }
+
+  .content-card{
+    margin-top:1.4rem;
+    background:var(--white);
+    border:1px solid rgba(17,23,42,0.08);
+    border-left:3px solid rgba(212,175,55,0.72);
+    border-radius:var(--radius);
+    padding:1.5rem 1.8rem 1.5rem 1.5rem;
+    padding-left:1.5rem;
+    min-height:auto;
+    overflow:visible;
+    word-wrap:break-word;
+    overflow-wrap:break-word;
+    box-shadow:var(--shadow);
+  }
+
+  .content-card h3{
+    margin:0 0 1rem;
+    font-size:1.45rem;
+    color:var(--navy-900);
+  }
+
+  .content-card p,
+  .content-card li{
+    font-size:0.95rem;
+    line-height:1.6;
+    word-wrap:break-word;
+    overflow-wrap:break-word;
+  }
+
+  .content-card p{margin:0 0 1rem;color:#384054}
+
+  .content-card ul{
+    margin:0;
+    padding-left:1.2rem;
+  }
+
+  .content-card li{
+    padding:0.3rem 0;
+    color:#2d3548;
+  }
+
+  .button{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:0.7rem;
+    padding:0.95rem 1.35rem;
+    min-height:54px;
+    border-radius:999px;
+    border:1px solid transparent;
+    text-decoration:none;
+    font-weight:800;
+    transition:transform 220ms ease, box-shadow 220ms ease;
+  }
+
+  .button:hover,
+  .button:focus-visible{transform:translateY(-2px)}
+
+  .button-primary{
+    background:linear-gradient(135deg, var(--gold-soft) 0%, var(--gold) 42%, #b58d16 100%);
+    color:var(--navy-950);
+    box-shadow:0 18px 40px rgba(19,21,31,0.26);
+  }
+
+  .footer{
+    padding:2rem 0 3rem;
+    background:#090d16;
+    color:rgba(255,255,255,0.72);
+    border-top:1px solid rgba(255,255,255,0.07);
+  }
+
+  .footer-inner{
+    display:flex;
+    flex-direction:column;
+    gap:0.8rem;
+  }
+
+  .footer a{
+    color:var(--gold-soft);
+    text-decoration:none;
+  }
+
+  .reveal{
+    transition:transform 700ms ease, filter 700ms ease;
+  }
+
+  .js .reveal{
+    transform:translateY(24px);
+    filter:saturate(0.95);
+  }
+
+  .js .reveal.in-view{
+    transform:none;
+    filter:none;
+  }
+
+  @media (min-width: 720px){
+    .footer-inner{flex-direction:row;justify-content:space-between;align-items:center}
+  }
+
+  @media (max-width: 719px){
+    html, body, main{overflow-x:hidden}
+    .nav{align-items:flex-start;flex-wrap:wrap}
+    .menu-toggle{display:inline-flex}
+    .nav-links{
+      display:none;
+      width:100%;
+      flex-direction:column;
+      align-items:flex-start;
+      gap:0.85rem;
+      padding:1rem;
+      border-radius:20px;
+      background:rgba(10,13,24,0.94);
+      border:1px solid rgba(255,255,255,0.08);
+    }
+    .nav-links.open{display:flex}
+    .nav-links a,
+    .nav-cta{width:100%}
+    .page-hero{padding:3rem 0 2.5rem}
+    .page-hero h1{font-size:2rem;line-height:1.06}
+    .page-hero p,
+    .content-card p,
+    .content-card li{font-size:0.9rem}
+    .content-card{
+      width:100%;
+      max-width:100%;
+      padding:1rem;
+      padding-left:1rem;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="site-shell" style="background: var(--white);">
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Начало">
+        <span class="brand-mark">Богданови и Маринов</span>
+        <span class="brand-note">Адвокатска кантора</span>
+      </a>
+      <button class="menu-toggle" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="nav-links" aria-label="Основна навигация">
+        <a href="index.html">Начало</a>
+        <a href="services.html">Услуги</a>
+        <a href="civil-law.html">Гражданско право</a>
+        <a href="criminal-law.html" style="color:var(--gold-soft)">Наказателно право</a>
+        <a href="prices.html">Цени</a>
+        <a href="crew.html">Екип</a>
+        <a class="nav-cta" href="contacts.html">Свържете се с нас</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb"><a href="index.html">Начало</a> <span>›</span> Наказателно и административно право</nav>
+        <h1>Наказателно и административно право</h1>
+        <p>Защита и представителство при производства, изискващи уверен процесуален контрол</p>
+      </div>
+    </section>
+
+    
+    <section class="content-section section-light">
+      <div class="container">
+        <div class="section-intro reveal">
+          <span class="section-tag">Наказателно и административно право</span>
+          <h2 class="section-title">Правна защита и съдействие</h2>
+        </div>
+
+        <div class="content-card reveal">
+          <h3>Правна защита и съдействие по наказателни дела</h3>
+          <p>Адвокатите от адвокатска кантора „Богданови и Маринов" ще окажат пълно съдействие и защита от самото начало до края на наказателния процес пред всички инстанции — МВР, МО, Агенция Митници, Районни съдилища, Окръжни съдилища, Апелативни съдилища, Върховен касационен съд, Специализирани съдилища, Военни съдилища, както и пред съответните им по ранг прокуратури.</p>
+          <ul>
+            <li>Представителство пред надлежните органи, включително пред МВР, митническите органи, военна полиция и съд, от момента на задържане под стража или от първото действие при започване на досъдебното производство по всички видове престъпления. Обжалване на актовете, с които се налагат мерките за неотклонение</li>
+            <li>Защита в досъдебното производство, както на обвиняемия, така и процесуално представителство на пострадали (жертви) от престъпления</li>
+            <li>Изготвяне и съгласуване на споразумения с прокуратурата</li>
+            <li>Конституиране като граждански ищец и частен обвинител на пострадалите от престъпление в съдебната фаза на наказателния процес</li>
+          </ul>
+        </div>
+
+        <div class="content-card reveal">
+          <h3>Защита и представителство по всички видове престъпления</h3>
+          <ul>
+            <li><strong>Престъпления против личността</strong> — убийство, телесни повреди, злепоставяне, отвличане и противозаконно лишаване от свобода, принуда и вземане на заложник, обида и клевета, блудство и изнасилване</li>
+            <li><strong>Престъпления против брака</strong> — неплащане на издръжка; футболно хулиганство, както и престъпления, извършени при превишаване пределите на неизбежна отбрана или „граждански арест"</li>
+            <li><strong>Престъпления против собствеността</strong> — кражба, грабеж, измама, документна измама, обсебване, изнудване</li>
+            <li><strong>Престъпления против стопанството</strong> — незаконни лов, риболов и сеч на дърва</li>
+            <li><strong>Престъпления против митническия режим</strong> — акцизни стоки и стоки без бандерол, квалифицирана контрабанда — стоки в големи размери, наркотици и прекурсори за тях</li>
+            <li><strong>Престъпления против паричната и кредитната система</strong></li>
+            <li><strong>Данъчни престъпления</strong></li>
+            <li><strong>Хазарт</strong></li>
+            <li><strong>Престъпления против реда и управлението</strong> — нелегално преминаване на граница и трафик на хора през граница</li>
+            <li><strong>Престъпления по служба; подкуп</strong></li>
+            <li><strong>Престъпления против правосъдието</strong> — набедяване в престъпление, лъжесвидетелство</li>
+            <li><strong>Документни престъпления</strong></li>
+            <li><strong>Компютърни престъпления</strong></li>
+            <li><strong>Престъпления против реда и общественото спокойствие</strong> — организиране на престъпна група, хулиганство, жестокост към животни</li>
+            <li><strong>Общоопасни престъпления</strong> — незаконно притежаване на оръжие, боеприпаси и пиротехнически изделия</li>
+            <li><strong>Престъпления против транспорта</strong> — катастрофи (ПТП с пътни превозни средства), пострадали пешеходци, велосипедисти, сблъскване между плавателни съдове, управление на МПС след употреба на алкохол и/или без шофьорска книжка от неправоспособен</li>
+            <li><strong>Наркотици</strong> — престъпления, свързани с производство, държане, употреба и пласиране на наркотици, техни аналози или прекурсори; военни престъпления</li>
+          </ul>
+        </div>
+
+        <div class="content-card reveal">
+          <h3>Правна защита и съдействие по административни дела</h3>
+          <p>Адвокатите от адвокатска кантора „Богданови и Маринов" оказват защита правата на гражданите при съставяне на:</p>
+          <ul>
+            <li>Неправилни и незаконосъобразни актове за установяване на административни нарушения и наказателни постановления, издадени от КАТ, ДНСК, ДВСК, ИА Автомобилна администрация, Министерство на финансите, Агенция митници и други органи</li>
+            <li>Заповеди за налагане на принудителни административни мерки и тяхното обжалване пред всички инстанции</li>
+            <li>Обжалване на наказателни постановления, издадени от КАТ с наказание глоба до 50,00 лева</li>
+          </ul>
+        </div>
+
+        <p style="text-align:center;margin-top:2rem;">
+          <a class="button button-primary" href="contacts.html" style="display:inline-flex;">Свържете се с нас</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2024 Адвокатска кантора Богданови и Маринов. Всички права запазени.</p>
+      <a href="https://topadvocati.com" target="_blank" rel="noopener noreferrer">topadvocati.com</a>
+    </div>
+  </footer>
+</div>
+
+<script>
+  document.documentElement.classList.add("js");
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("in-view");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.18, rootMargin: "0px 0px -8% 0px" });
+  document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+</script>
+<script>
+  const toggle = document.querySelector(".menu-toggle");
+  const navLinks = document.querySelector(".nav-links");
+  if (toggle && navLinks) {
+    toggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      toggle.classList.toggle("active");
+      toggle.setAttribute("aria-expanded", isOpen);
+    });
+    navLinks.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        toggle.classList.remove("active");
+        toggle.setAttribute("aria-expanded", "false");
+      });
+    });
+  }
+</script>
+</body>
+</html>
